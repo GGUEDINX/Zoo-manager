@@ -9,7 +9,6 @@ Este projeto é um Sistema Web para o gerenciamento de um Zoológico, desenvolvi
 * **Backend (API):** PHP 8+
 * **Banco de Dados:** MySQL/MariaDB (via PDO)
 * **Frontend (Views):** HTML5, CSS3, (Requisições AJAX/JSON)
-* **Testes Automatizados:** PHPUnit (Testes de Integração de API)
 * **Boas Práticas:** Padrão RESTful, PDO Prepared Statements e Validação de Dados.
 
 ## Desafios encontrados
